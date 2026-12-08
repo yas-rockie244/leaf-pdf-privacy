@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaf PDF — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6faf7;
+      --card: #ffffff;
+      --text: #15211a;
+      --muted: #4b5e53;
+      --primary: #147a4b;
+      --border: #dce8e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1713;
+        --card: #16211b;
+        --text: #edf5f0;
+        --muted: #a6b9ae;
+        --primary: #34c77b;
+        --border: #25362c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; color: var(--primary); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+    .callout {
+      background: color-mix(in srgb, var(--primary) 10%, transparent);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Leaf PDF Privacy Policy</h1>
+    <p class="meta">Effective Date: November 30, 2026 &bull; Developer: <strong>Kryphra Labs</strong> &bull; Package: <code>com.kryphralabs.leafpdf</code></p>
+
+    <div class="callout">
+      <strong>Summary:</strong> Leaf PDF is an offline-first document &amp; PDF toolkit. Your documents, ID cards, signatures, and OCR text stay strictly on your device and are never uploaded to Leaf PDF servers.
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>Leaf PDF does not require an account, login, or cloud sync. We do not collect, store, sell, or transmit:</p>
+    <ul>
+      <li>Your PDFs, Office documents, text/XML files, scanned pages, or photos.</li>
+      <li>Extracted OCR text, handwritten signatures, redactions, or PDF passwords.</li>
+      <li>Personal identifiers such as your name, email address, phone number, contacts, or precise location.</li>
+      <li>Third-party advertising IDs or cross-app tracking data (Leaf PDF contains zero ads).</li>
+    </ul>
+
+    <h2>2. On-Device Processing &amp; Google ML Kit</h2>
+    <p>Document viewing, compression, lossless merging &amp; splitting, watermarking, signing, redaction, and text recognition (OCR) execute locally on your device.</p>
+    <p>Leaf PDF uses Google ML Kit's on-device Text Recognition and Google Play Services Document Scanner libraries to provide accurate offline scanning and OCR. While your actual documents and images are processed locally on your device and are never sent to Leaf PDF servers, Google ML Kit / Google Play Services libraries may transmit limited technical telemetry (such as model initialization status, API performance, and crash diagnostics) to Google in accordance with the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">Google ML Kit Terms of Service</a>.</p>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong>Camera (<code>CAMERA</code>):</strong> Used only when you actively scan a document or capture an ID card photo inside the app.</li>
+      <li><strong>Storage Access Framework &amp; MediaStore:</strong> Used to read and save documents only inside app storage or folders and files you explicitly select. Leaf PDF does not request broad "All Files Access" (<code>MANAGE_EXTERNAL_STORAGE</code>).</li>
+      <li><strong>Local Bookmarks &amp; Preferences:</strong> Stored exclusively in private app storage (Room database and Android DataStore) on your device. Uninstalling the app deletes all local app data.</li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Exports</h2>
+    <p>Leaf PDF only shares a document when you explicitly tap the Share button and choose a destination app (such as email or messaging) via Android's secure <code>FileProvider</code> system.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Leaf PDF is a general-purpose productivity utility and does not knowingly collect personal information from children under 13 (or the applicable age of consent in your jurisdiction).</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy to reflect app improvements or legal requirements. Any updates will be published at this URL with a revised effective date.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact <strong>Kryphra Labs</strong> at <a href="mailto:support@kryphralabs.com"><strong>support@kryphralabs.com</strong></a>.</p>
+  </main>
+</body>
+</html>
